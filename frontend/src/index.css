@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+/* Background */
+body {
+  background: linear-gradient(to bottom right, #0f172a, #1e293b, #000);
+  color: white;
+}
+
+/* Glass UI */
+.glass {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+  border-radius: 12px;
+  padding: 20px;
+}

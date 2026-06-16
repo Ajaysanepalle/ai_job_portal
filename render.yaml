@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: ai-job-portal-frontend
+    runtime: node
+    buildCommand: cd frontend && npm install && npm run build
+    startCommand: cd frontend && npm install && npx serve -s dist -l 3000
+    envVars:
+      - key: VITE_API_URL
+        value: https://your-backend-url.onrender.com
+        scope: build
